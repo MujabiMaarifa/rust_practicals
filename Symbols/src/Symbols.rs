@@ -8,4 +8,12 @@ use crate::internable::Internable;
 pub struct Symbol(u32);
 
 impl Symbol{
+    //create a symbol
+    pub fn new(index: u32) -> Self {
+        Self(index)
+    }
+    //get the index of the symbol
+    pub fn index(&self) -> u32{
+        Self.0
+    }
 }
